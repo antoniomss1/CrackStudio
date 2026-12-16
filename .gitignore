@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+dataset/Positive/
+dataset/Negative/
+results/*
+!results/.gitkeep
+dataset_sintetico/

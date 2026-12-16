@@ -1,0 +1,21 @@
+# Tema do CrackLab.
+# Sem "base" fixa: o app segue o tema do sistema operacional/navegador e o
+# usuário pode alternar em ⋮ (canto superior direito) → Settings → tema.
+
+[theme]
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#1F5F8B"
+backgroundColor = "#F3F4F4"
+secondaryBackgroundColor = "#E2E5E6"
+textColor = "#1C2226"
+
+[theme.dark]
+primaryColor = "#6BAED6"
+backgroundColor = "#14181B"
+secondaryBackgroundColor = "#222A30"
+textColor = "#E3E7E9"
+
+[server]
+maxUploadSize = 25
